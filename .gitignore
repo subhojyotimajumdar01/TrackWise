@@ -7,3 +7,5 @@ backend/target/
 .DS_Store
 *.bak
 *.bak2
+backend/output/
+frontend/dist/
