@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:15
+    container_name: trackwise-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: trackwise
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres

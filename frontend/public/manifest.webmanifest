@@ -1,0 +1,15 @@
+﻿{
+  "name": "TrackWise - Smart Expense Tracker",
+  "short_name": "TrackWise",
+  "description": "Track expenses, budgets and smart analytics in pastel",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#DCEDC1",
+  "theme_color": "#FF8B94",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

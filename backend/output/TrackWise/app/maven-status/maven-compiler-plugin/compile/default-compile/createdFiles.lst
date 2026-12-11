@@ -1,0 +1,4 @@
+com\trackwise\backend\model\Transaction.class
+com\trackwise\backend\BackendApplication.class
+com\trackwise\backend\controller\TransactionController.class
+com\trackwise\backend\repository\TransactionRepository.class
