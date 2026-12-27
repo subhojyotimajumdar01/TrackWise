@@ -9,3 +9,5 @@ backend/target/
 *.bak2
 backend/output/
 frontend/dist/
+*.class
+*.jar
