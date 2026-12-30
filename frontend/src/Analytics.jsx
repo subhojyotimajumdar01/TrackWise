@@ -1,10 +1,10 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 export default function Analytics(){
   const [data,setData]=useState(null);
   const token=localStorage.getItem("tw_token");
   useEffect(()=>{
     if(!token) return;
-    fetch("http://localhost:8080/api/analytics/summary",{headers:{Authorization:"Bearer "+token}})
+    fetch((import.meta.env.VITE_API_URL || "http://localhost:8080") + "/api/analytics/summary",{headers:{Authorization:"Bearer "+token}})
       .then(r=>r.ok?r.json():null).then(setData).catch(()=>{});
   },[token]);
   if(!data) return null;
@@ -35,3 +35,5 @@ export default function Analytics(){
     </div>
   );
 }
+
+

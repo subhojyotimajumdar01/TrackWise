@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react'
+﻿import { useState, useEffect } from 'react'
 import './App.css'
-const API = 'http://localhost:8080/api/transactions'
+const API = (import.meta.env.VITE_API_URL || 'http://localhost:8080') + '/api/transactions'
 export default function Admin({ onBack, token }) {
   const [transactions, setTransactions] = useState([])
   const [search, setSearch] = useState('')
@@ -21,3 +21,5 @@ export default function Admin({ onBack, token }) {
     </div>
   )
 }
+
+
